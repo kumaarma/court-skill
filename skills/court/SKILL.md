@@ -52,7 +52,8 @@ Read the flags out of the request. Everything that is not a flag is the case.
 | `--quick` | 6 jurors. |
 | `--seed S` | Fixes which jurors sit on a smaller jury. Default: random, and recorded. |
 
-Run `COURT plan` with the same flags and tell the user in one line how big the trial is, for example
+Run `COURT plan` with the same `--jury` or `--quick` flag (`--seed` is only for `init`) and tell the
+user in one line how big the trial is, for example
 "12 jurors, 17 sub-agent calls", then start. If this skill fired on its own (the user never asked for
 a trial), ask once first and offer `--quick`.
 
